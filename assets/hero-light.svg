@@ -62,7 +62,7 @@
 
   <text x="42" y="46" fill="#b45309" font-size="11.5" font-family="ui-monospace, Menlo, Consolas, monospace" letter-spacing="1.5">星とコードのあいだで · OBSERVATORY LOG</text>
   <text x="42" y="94" fill="#1b2333" font-size="37" font-weight="700" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" letter-spacing="-0.5">Harsh Dhiman</text>
-  <text x="42" y="126" fill="#4a5875" font-size="14" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">Software developer &amp; creative designer — AI systems, 3D worlds &amp; quiet Japanese tools.</text>
+  <text x="42" y="126" fill="#4a5875" font-size="14" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">Software developer &amp; creative designer - building cool tech</text>
 
   <g transform="translate(42, 148)">
     <rect width="398" height="30" rx="15" fill="#ffffff" stroke="#d2dae8" stroke-width="1"/>

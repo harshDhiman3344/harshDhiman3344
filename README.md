@@ -10,16 +10,16 @@
 
 <br /><br />
 
-Building **ML &amp; RAG systems**, **3D &amp; shader experiments**, **tiny hardware**, and calm tools for **日本語**.  
+Building **ML &amp; RAG systems**, **Full-stack web applications**, **3D &amp; shader experiments**, and **hardware**  
 <sub><code>"Make it work → make it right → make it fast → make it beautiful."</code></sub>
 
 </div>
 
 <br />
 
-<!-- JAPANESE ARTWORK (swap assets/featured.jpg with your own image anytime) + OBSERVATORY STATS -->
+<!-- DESK ARTWORK (swap assets/featured.png with your own image anytime) + OBSERVATORY STATS -->
 <p align="center">
-  <img src="./assets/featured.jpg" alt="Japanese night observatory balcony" width="34%" />
+  <img src="./assets/featured.png" alt="Late-night physics and code desk" width="34%" />
   &nbsp;
   <a href="https://github.com/harshDhiman3344/harshDhiman3344">
     <picture>
